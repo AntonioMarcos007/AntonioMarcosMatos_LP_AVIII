@@ -22,19 +22,22 @@ Projeto desenvolvido pelo aluno Antonio Marcos Matos de Almeida para a disciplin
 
 ### Compilação
 ```bash
-g++ -std=c++17 -Wall -Wextra -pedantic caixa_eletronico.cpp -o caixa_eletronico
-Execução
+g++ -std=c++17 -Wall -Wextra -pedantic AntonioMarcosMatos_LP_AVIII.cpp -o caixa_eletronico
+```
+
+### Execução
 No Linux/macOS ou terminal compatível:
-
-Bash
+```bash
 ./caixa_eletronico
+```
+
 No Windows (Prompt de Comando / PowerShell):
-
-DOS
+```bat
 .\caixa_eletronico.exe
-Cenários Sugeridos de Teste
-Cadastro de contas: Criar uma Conta Corrente (com saldo inicial e limite de cheque especial) e uma Conta Poupança (com saldo inicial e taxa de juros).
+```
 
-Regras de saque: Testar um saque que utilize o cheque especial na Conta Corrente e comparar com um saque acima do saldo na Conta Poupança (deve ser recusado).
+## Cenários Sugeridos de Teste
 
-Rendimento e extrato: Aplicar juros na Conta Poupança (e testar a aplicação em uma Conta Corrente para validar o bloqueio) e consultar o histórico de transações.
+1. **Cadastro de contas:** Criar uma Conta Corrente (com saldo inicial e limite de cheque especial) e uma Conta Poupança (com saldo inicial e taxa de juros).
+2. **Regras de saque:** Testar um saque que utilize o cheque especial na Conta Corrente e comparar com um saque acima do saldo na Conta Poupança (deve ser recusado).
+3. **Rendimento e extrato:** Aplicar juros na Conta Poupança (e testar a aplicação em uma Conta Corrente para validar o bloqueio) e consultar o histórico de transações.
